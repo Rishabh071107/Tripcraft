@@ -1,75 +1,90 @@
 
-*{
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    margin:0%;
-    padding: 0%;
-    overflow-y: hid;
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #2fd800;
+  color:white ;
+}
+
+.navbar .logo {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu ul li a {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+  color: #90e0ef;
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icons a:hover ion-icon {
+  transform: scale(1.2);
+  color: #90e0ef;
+}
+
+.hero {
+  height: 90vh;
+  background: url('relax.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: white;
+}
+
+.content h1 {
+  font-size: 50px;
+}
+
+.content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.content a {
+  background: #2fd800;
+  padding: 12px 25px;
+  color: white;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: background 0.3s ease;
+}
+
+.content a:hover {
+  background: #0077b6;
 }
 
 
-
-
-
-.navbar{
-    width: 1010px;
-    height: 53px;
-    margin: 0%;
-    background-color: black ;
-}
-.icon{
-    width: 20px;
-    float: left;
-    height: 20px; 
-   
- 
-}
-
-.name{
-    color:orange;
-    font-size: 25px;
-     font-family:Arial ;
-     padding-left: 10px;
-     padding-right: 10px;
-     float:left;
-     padding-top: 20px;
-      border-right: solid orange 2px;
-      
-}
-.menu{
-
-    width: 400px;
-    float:left;
-    height:70px;
-}
-
-ul{
-    float: left;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    
-}
-
-.li1{
-    list-style-type: none;
-    margin-left: 62px;
-    margin-top:27px;
-    font-size: 14px;
-    color:wheat;
-    font-family: arial;
-    transition: 0.4s ease-in-out; 
-    text-decoration: none;
-    
-}
-.li1:hover{
-     color:brown;
-}
-
-.container{
-    background-image: url(premium_photo-1675756583681-0f809804764c.avif);
-    background-repeat: no-repeat;
-    background-image: cover;
-    height: 300vh;
-    
-    
-}
