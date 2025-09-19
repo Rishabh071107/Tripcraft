@@ -5,3 +5,71 @@
     font-size: 20px;
     font-weight: 500;
 }
+
+
+  body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background : rgb(rgb(37, 214, 43))
+      margin: 0;
+      padding: 0;
+    }
+
+    .about {
+      height: 60vh;
+      background: url('beautiful-nature-tropical-beach.jpg') ;
+      background-repeat: no-repeat;
+      background-image: cover ;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 0 20px;
+    }
+
+    .about h1 {
+      font-size: 3rem;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 50px auto;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .content p {
+      margin: 20px 0;
+      font-size: 1.2rem;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .images img {
+      width: 280px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+    .parent{
+      display: flex;
+      flex-wrap: wrap;
+    }
